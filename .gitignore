@@ -1,0 +1,11 @@
+# Pliki wykonywalne i binarne
+main
+*.o
+*.out
+*.hex
+*.exe
+
+# Foldery systemowe i tymczasowe
+.DS_Store
+.vscode/
+temp/
